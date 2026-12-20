@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    padding: 20px;
+}
+.wadah {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    height: 340px;
+    margin: 0 auto;
+}
+header, footer {
+    background-color: #f0e68c;
+    padding: 12px;
+}
+.tengah {
+    display: flex;
+    flex: 1;
+}
+article {
+    flex: 1;
+    padding: 12px;
+}
+aside {
+    width: 100px;
+    padding: 12px;
+    background-color: #ffc0cb;
+}
+nav {
+    width: 100px;
+    padding: 12px;
+    background-color: #00dcc8;
+}

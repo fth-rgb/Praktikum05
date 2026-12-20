@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    padding: 20px;
+}
+#wadah {
+    position: relative;
+    width: 600px;
+    height: 430px;
+    margin: 0 auto;
+}
+#wadah div {
+    position: absolute;
+    border: 1px solid #333333;
+    box-sizing: border-box;
+}
+#a { top: 0;     left: 0;     width: 100px; height: 40px;  background-color: #f4ea45; }
+#b { top: 0;     left: 110px; width: 490px; height: 40px;  background-color: #ff6624; }
+#c { top: 50px;  left: 0;     width: 100px; height: 320px; background-color: #aedf90; }
+#d { top: 50px;  left: 110px; width: 330px; height: 320px; background-color: #d1d5d8; }
+#e { top: 50px;  left: 450px; width: 150px; height: 320px; background-color: #4dd8fb; }
+#f { top: 380px; left: 0;     width: 600px; height: 40px;  background-color: #1a66f5; }

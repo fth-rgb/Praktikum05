@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    padding: 20px;
+}
+#wadah {
+    width: 600px;
+    margin: 0 auto;
+}
+.header {
+    height: 60px;
+    margin-bottom: 30px;
+    background-color: #aedf90;
+    border: 1px solid #333333;
+}
+.baris {
+    overflow: hidden;      /* membersihkan float */
+    margin-bottom: 30px;
+}
+.menu {
+    float: left;
+    width: 118px;
+    height: 100px;
+    border: 1px solid #333333;
+}
+.isi {
+    float: right;
+    width: 448px;
+    height: 100px;
+    border: 1px solid #333333;
+}
+.kuning { background-color: #f4ea45; }
+.oranye { background-color: #ff6624; }
+.biru   { background-color: #4dd8fb; }
